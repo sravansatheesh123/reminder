@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "751233117386",
+    "project_id": "reminder-app-fde20",
+    "storage_bucket": "reminder-app-fde20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751233117386:android:b61dcbb75ffa6a68fe5833",
+        "android_client_info": {
+          "package_name": "com.example.reminder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMV1a2vfR_pf1mkglJ6laNeN_nK1BBu-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
